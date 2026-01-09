@@ -66,7 +66,6 @@ The application follows \*\*CRUD operations\*\*:
 
 ```bash
 
-git clone https://github.com/your-username/Student-Information-System.git
-
+git clone https://github.com/khadibd/Student-Information-System
 
 
