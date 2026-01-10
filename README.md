@@ -67,13 +67,14 @@ The application follows \*\*CRUD operations\*\*:
 ```bash
 
 git clone https://github.com/khadibd/Student-Information-System
+```
 
 3\. Run the program:
 
 ```bash
 
 python student_info_app.py
-
+```
 
 
 📂 Data Storage
@@ -83,8 +84,9 @@ student_data.csv
 
 Author
 
-Khadija Bouadi
+Eng. Khadija Bouadi
 Email: khadijabouadi00@gmail.com
 GitHub: khadibd
+
 
 
