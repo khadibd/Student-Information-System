@@ -4,13 +4,13 @@
 
 ## 📌 Description
 
-This project is a \*\*Student Information System\*\* built using \*\*Python and Tkinter\*\*.  
+This project is a Student Information System built using Python and Tkinter.  
 
-It allows users to manage student data through a graphical user interface (GUI) and stores the data in a \*\*CSV file\*\*.
+It allows users to manage student data through a graphical user interface (GUI) and stores the data in a CSV file.
 
 
 
-The application follows \*\*CRUD operations\*\*:
+The application follows CRUD operations:
 
 - Create (Add student)
 
@@ -96,5 +96,6 @@ For any queries, reach out to:
 GitHub: @khadibd
 
 Email: khadibd00@gmail.com
+
 
 
