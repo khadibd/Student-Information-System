@@ -1,8 +1,8 @@
-\# Student Information System (Python Tkinter)
+# Student Information System (Python Tkinter)
 
 
 
-\## 📌 Description
+## 📌 Description
 
 This project is a \*\*Student Information System\*\* built using \*\*Python and Tkinter\*\*.  
 
@@ -12,27 +12,13 @@ It allows users to manage student data through a graphical user interface (GUI) 
 
 The application follows \*\*CRUD operations\*\*:
 
-\- Create (Add student)
+- Create (Add student)
 
-\- Read (Display student information)
+- Read (Display student information)
 
-\- Update (Modify student data)
+- Update (Modify student data)
 
-\- Delete (Remove student)
-
-
-
----
-
-
-
-\## 🛠 Technologies Used
-
-\- Python
-
-\- Tkinter (GUI)
-
-\- CSV (Data storage)
+- Delete (Remove student)
 
 
 
@@ -40,17 +26,13 @@ The application follows \*\*CRUD operations\*\*:
 
 
 
-\## ✨ Features
+## 🛠 Technologies Used
 
-\- Add a student (Name, CNE, Filière)
+- Python
 
-\- Search and display student information using CNE
+- Tkinter (GUI)
 
-\- Update existing student information
-
-\- Delete a student by CNE
-
-\- Data persistence using a CSV file
+- CSV (Data storage)
 
 
 
@@ -58,18 +40,36 @@ The application follows \*\*CRUD operations\*\*:
 
 
 
-\## ▶️ How to Run
+## ✨ Features
 
-1\. Make sure Python is installed
+- Add a student (Name, CNE, Filière)
 
-2\. Clone the repository:
+- Search and display student information using CNE
+
+- Update existing student information
+
+- Delete a student by CNE
+
+- Data persistence using a CSV file
+
+
+
+---
+
+
+
+## ▶️ How to Run
+
+1. Make sure Python is installed
+
+2. Clone the repository:
 
 ```bash
 
 git clone https://github.com/khadibd/Student-Information-System
 ```
 
-3\. Run the program:
+3. Run the program:
 
 ```bash
 
@@ -82,11 +82,19 @@ Student data is stored in a file called:
 
 student_data.csv
 
-Author
+---
+
+### 👩‍💻 Author
 
 Eng. Khadija Bouadi
-Email: khadijabouadi00@gmail.com
-GitHub: khadibd
 
+
+### 📧 Contact
+
+For any queries, reach out to:
+
+GitHub: @khadibd
+
+Email: khadibd00@gmail.com
 
 
